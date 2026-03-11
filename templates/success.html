@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Paiement confirmé</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="success-container">
+
+<div class="checkmark-circle">
+    <div class="background"></div>
+    <div class="checkmark draw"></div>
+</div>
+
+<h2>Paiement confirmé</h2>
+<p>Votre participation a été enregistrée avec succès.</p>
+
+<a href="/" class="return-btn">Retour à l'accueil</a>
+
+</div>
+
+<!-- Audio -->
+<audio id="successSound">
+    <source src="{{ url_for('static', filename='success.mp3') }}" type="audio/mpeg">
+</audio>
+
+<script>
+window.onload = function() {
+    document.getElementById("successSound").play();
+};
+</script>
+
+</body>
+</html>

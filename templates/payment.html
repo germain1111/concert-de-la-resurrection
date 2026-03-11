@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Paiement Wave</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="payment-box">
+
+<h2>Scanner le QR Wave</h2>
+
+<img src="static/wave_qr.png" width="350"/>
+
+<form action="/confirm_payment" method="POST">
+<button type="submit" class="pay-btn">J'ai effectué le paiement</button>
+</form>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,210 @@
+/* ============================= */
+/* RESET & GLOBAL */
+/* ============================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #fff6e6, #ffffff);
+    color: #333;
+    text-align: center;
+}
+
+/* ============================= */
+/* CONTAINER */
+/* ============================= */
+
+.container {
+    width: 95%;
+    max-width: 700px;
+    margin: auto;
+    padding-bottom: 50px;
+}
+
+/* ============================= */
+/* AFFICHE */
+/* ============================= */
+
+.affiche {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* ============================= */
+/* COUNTDOWN */
+/* ============================= */
+
+.countdown {
+    margin: 25px 0;
+    font-size: 26px;
+    font-weight: bold;
+    color: #d32f2f;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* ============================= */
+/* FORMULAIRE */
+/* ============================= */
+
+.form-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.form-box input,
+.form-box select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.form-box input:focus,
+.form-box select:focus {
+    border-color: #ff6600;
+    outline: none;
+    box-shadow: 0 0 8px rgba(255,102,0,0.3);
+}
+
+/* ============================= */
+/* BUTTON */
+/* ============================= */
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    background: linear-gradient(45deg, #ff6600, #ff3300);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255,102,0,0.4);
+}
+
+/* ============================= */
+/* PAYMENT PAGE */
+/* ============================= */
+
+.payment-box {
+    margin-top: 120px;
+}
+
+.payment-box img {
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.pay-btn {
+    background: #4CAF50;
+}
+
+.pay-btn:hover {
+    background: #388E3C;
+}
+
+/* ============================= */
+/* SUCCESS PAGE */
+/* ============================= */
+
+.success-container {
+    margin-top: 120px;
+}
+
+.checkmark-circle {
+    width: 150px;
+    height: 150px;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.background {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: #4CAF50;
+    position: absolute;
+    animation: pop 0.4s ease-out;
+}
+
+@keyframes pop {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.checkmark {
+    transform: rotate(45deg);
+    height: 75px;
+    width: 35px;
+    border-bottom: 8px solid white;
+    border-right: 8px solid white;
+    position: absolute;
+    top: 35px;
+    left: 55px;
+    animation: draw 0.6s ease forwards;
+}
+
+@keyframes draw {
+    0% { height: 0; width: 0; }
+    100% { height: 75px; width: 35px; }
+}
+
+.return-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #ff6600;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.return-btn:hover {
+    background: #e65100;
+}
+
+/* ============================= */
+/* RESPONSIVE MOBILE */
+/* ============================= */
+
+@media (max-width: 600px) {
+
+    .countdown {
+        font-size: 20px;
+    }
+
+    .form-box {
+        padding: 20px;
+    }
+
+    button {
+        font-size: 15px;
+    }
+
+}

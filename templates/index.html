@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Concert de la Résurrection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<img src="{{ url_for('static', filename='Affiche.png') }}" class="affiche">
+
+<h2>⏳ Compte à rebours</h2>
+<div id="countdown" class="countdown"></div>
+
+<form method="POST" class="form-box">
+
+<input type="text" name="nom" placeholder="Nom" required>
+<input type="text" name="prenom" placeholder="Prénom" required>
+<input type="text" name="ville" placeholder="Ville" required>
+<input type="text" name="paroisse" placeholder="Paroisse" required>
+<input type="text" name="contact" placeholder="Contact" required>
+
+<select name="montant">
+<option value="1000">1000 Fcfa</option>
+<option value="2000">2000 Fcfa</option>
+<option value="5000">5000 Fcfa</option>
+<option value="10000">10000 Fcfa</option>
+</select>
+
+<button type="submit">Continuer vers paiement</button>
+
+</form>
+</div>
+
+<script>
+var eventDate = new Date("April 11, 2026 15:00:00").getTime();
+
+setInterval(function() {
+    var now = new Date().getTime();
+    var distance = eventDate - now;
+
+    var days = Math.floor(distance / (1000*60*60*24));
+    var hours = Math.floor((distance % (1000*60*60*24)) / (1000*60*60));
+    var minutes = Math.floor((distance % (1000*60*60)) / (1000*60));
+    var seconds = Math.floor((distance % (1000*60)) / 1000);
+
+    document.getElementById("countdown").innerHTML =
+        days + "j " +
+        hours + "h " +
+        minutes + "m " +
+        seconds + "s ";
+}, 1000);
+
+
+function playSuccessSound() {
+        var audio = document.getElementById('success.mp3');
+        audio.play();
+    }
+
+    // Exemple : jouer le son après validation d'un formulaire
+    var form = document.getElementById('myForm'); // remplace 'myForm' par l'ID de ton formulaire
+    if (form) {
+        form.addEventListener('submit', function(e) {
+            e.preventDefault(); // empêche l'envoi réel (à tester)
+            playSuccessSound();
+            alert("Validation réussie !");
+        });
+    }
+</script>
+<audio id="successSound">
+    <source src="static/success.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>
